@@ -10,7 +10,7 @@ import net.minecraft.world.item.Item;
 
 public class ModItems {
     private static final FoodProperties COOKED = new FoodProperties.Builder().nutrition(5).build();
-    private static final FoodProperties UNCOOKED = new FoodProperties.Builder().nutrition(5).build(); 
+    private static final FoodProperties UNCOOKED = new FoodProperties.Builder().nutrition(3).build();
 
     public static void initialize () {}
 
