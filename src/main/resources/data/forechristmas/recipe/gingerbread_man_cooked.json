@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:smelting",
+    "ingredient": "forechristmas:gingerbread_man_uncooked",
+    "result": {
+        "id": "forechristmas:gingerbread_man_cooked"
+    },
+    "experience": 0.5,
+    "cookingtime": 200
+}
