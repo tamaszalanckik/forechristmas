@@ -23,6 +23,7 @@ public class Forechristmas implements ModInitializer {
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_MAN_COOKED));
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_STAR_UNCOOKED));
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_STAR_COOKED));
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.FLOUR));
 	}
 
 	public static Identifier id(String path) {

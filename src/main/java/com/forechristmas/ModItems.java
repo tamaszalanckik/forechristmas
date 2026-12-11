@@ -57,4 +57,10 @@ public class ModItems {
         Item::new,
         new Item.Properties().food(COOKED)
     );
+
+    public static final Item FLOUR = register(
+        ModItemIds.FLOUR,
+        Item::new,
+        new Item.Properties()
+    );
 }

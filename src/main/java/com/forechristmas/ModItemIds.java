@@ -20,4 +20,6 @@ public class ModItemIds {
     public static final ResourceKey<Item> GINGERBREAD_STAR_UNCOOKED = create("gingerbread_star_uncooked");
 
     public static final ResourceKey<Item> GINGERBREAD_STAR_COOKED = create("gingerbread_star_cooked");
+
+    public static final ResourceKey<Item> FLOUR = create("flour");
 }
