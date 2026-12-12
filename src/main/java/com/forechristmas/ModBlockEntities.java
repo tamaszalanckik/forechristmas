@@ -11,6 +11,9 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 public class ModBlockEntities {
     public static void initialize() {}
 
+    public static final BlockEntityType<MortarBlockEntity> MORTAR_BLOCK_ENTITY = 
+        register("mortar", MortarBlockEntity::new, ModBlocks.MORTAR);
+
     public static final BlockEntityType<MillstoneBlockEntity> MILLSTONE_BLOCK_ENTITY =
             register("millstone", MillstoneBlockEntity::new, ModBlocks.MILLSTONE);
 
