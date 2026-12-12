@@ -8,4 +8,6 @@ public class ModBlockItemIds {
         Identifier id = Forechristmas.id(name);
         return BlockItemId.create(id, id);
     }
+
+    public static final BlockItemId MILLSTONE = create("millstone");
 }

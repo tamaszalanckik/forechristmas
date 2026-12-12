@@ -16,6 +16,7 @@ public class Forechristmas implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.initialize();
+		ModBlocks.initialize();
 
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_FLAT_UNCOOKED));
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_FLAT_COOKED));
@@ -24,6 +25,8 @@ public class Forechristmas implements ModInitializer {
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_STAR_UNCOOKED));
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_STAR_COOKED));
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.FLOUR));
+
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register((c) -> c.accept(ModBlocks.MILLSTONE.asItem()));
 	}
 
 	public static Identifier id(String path) {
