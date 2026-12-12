@@ -17,6 +17,7 @@ public class Forechristmas implements ModInitializer {
 	public void onInitialize() {
 		ModItems.initialize();
 		ModBlocks.initialize();
+		ModBlockEntities.initialize();
 
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_FLAT_UNCOOKED));
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register((c) -> c.accept(ModItems.GINGERBREAD_FLAT_COOKED));
