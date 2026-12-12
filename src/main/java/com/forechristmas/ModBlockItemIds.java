@@ -10,4 +10,6 @@ public class ModBlockItemIds {
     }
 
     public static final BlockItemId MILLSTONE = create("millstone");
+
+    public static final BlockItemId MORTAR = create("mortar");
 }

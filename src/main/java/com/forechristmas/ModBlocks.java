@@ -34,4 +34,10 @@ public class ModBlocks {
             Block::new,
             BlockBehaviour.Properties.of().sound(SoundType.ANVIL)
     );
+
+    public static final Block MORTAR = register(
+        ModBlockItemIds.MORTAR,
+        Block::new,
+        BlockBehaviour.Properties.of().noOcclusion()
+    );
 }

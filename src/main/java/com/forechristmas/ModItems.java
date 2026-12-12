@@ -63,4 +63,10 @@ public class ModItems {
         Item::new,
         new Item.Properties()
     );
+
+    public static final Item PESTLE = register(
+        ModItemIds.PESTLE,
+        Item::new,
+        new Item.Properties()
+    );
 }
