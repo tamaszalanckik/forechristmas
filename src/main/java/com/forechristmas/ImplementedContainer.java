@@ -1,10 +1,15 @@
 package com.forechristmas;
 
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
 import net.minecraft.world.Container;
 import net.minecraft.world.ContainerHelper;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.BlockHitResult;
 
 /**
  * A simple {@link Container} implementation with only default methods + an item list getter.
@@ -132,4 +137,6 @@ public interface ImplementedContainer extends Container {
     default boolean stillValid(Player player) {
         return true;
     }
+
+    InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit);
 }
