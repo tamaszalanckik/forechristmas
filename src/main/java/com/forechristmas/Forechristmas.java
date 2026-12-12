@@ -8,6 +8,10 @@ import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import com.forechristmas.Block.ModBlocks;
+import com.forechristmas.BlockEntity.ModBlockEntities;
+import com.forechristmas.Item.ModItems;
+
 public class Forechristmas implements ModInitializer {
 	public static final String MOD_ID = "forechristmas";
 

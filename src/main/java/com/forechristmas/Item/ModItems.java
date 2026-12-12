@@ -1,4 +1,4 @@
-package com.forechristmas;
+package com.forechristmas.Item;
 
 import java.util.function.Function;
 

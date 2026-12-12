@@ -1,4 +1,6 @@
-package com.forechristmas;
+package com.forechristmas.Item;
+
+import com.forechristmas.Forechristmas;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;

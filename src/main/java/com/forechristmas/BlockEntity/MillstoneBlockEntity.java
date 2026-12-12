@@ -1,4 +1,4 @@
-package com.forechristmas;
+package com.forechristmas.BlockEntity;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
@@ -19,6 +19,8 @@ import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.BlockHitResult;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
+
+import com.forechristmas.Container.ImplementedContainer;
 
 public class MillstoneBlockEntity extends BlockEntity implements ImplementedContainer, MenuProvider {
     private final NonNullList<ItemStack> items = NonNullList.withSize(1, ItemStack.EMPTY);

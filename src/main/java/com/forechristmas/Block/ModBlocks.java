@@ -1,4 +1,4 @@
-package com.forechristmas;
+package com.forechristmas.Block;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;

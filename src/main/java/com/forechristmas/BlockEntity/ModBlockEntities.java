@@ -1,4 +1,7 @@
-package com.forechristmas;
+package com.forechristmas.BlockEntity;
+
+import com.forechristmas.Forechristmas;
+import com.forechristmas.Block.ModBlocks;
 
 import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
 import net.minecraft.core.Registry;

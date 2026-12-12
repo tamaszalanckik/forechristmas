@@ -1,4 +1,7 @@
-package com.forechristmas;
+package com.forechristmas.Types;
+
+import com.forechristmas.Forechristmas;
+import com.forechristmas.Menu.MillstoneMenu;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;

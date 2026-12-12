@@ -1,10 +1,12 @@
-package com.forechristmas;
+package com.forechristmas.Block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jspecify.annotations.Nullable;
+
+import com.forechristmas.BlockEntity.MillstoneBlockEntity;
 
 public class MillstoneBlock extends BaseEntityBlock {
     public MillstoneBlock(Properties settings) {

@@ -1,4 +1,6 @@
-package com.forechristmas;
+package com.forechristmas.Block;
+
+import com.forechristmas.Forechristmas;
 
 import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.Identifier;

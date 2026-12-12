@@ -1,4 +1,6 @@
-package com.forechristmas;
+package com.forechristmas.Menu;
+
+import com.forechristmas.Types.ModMenuTypes;
 
 import net.minecraft.world.Container;
 import net.minecraft.world.SimpleContainer;

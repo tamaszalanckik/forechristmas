@@ -1,4 +1,4 @@
-package com.forechristmas;
+package com.forechristmas.Container;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
