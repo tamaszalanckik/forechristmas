@@ -6,6 +6,8 @@
   "item.forechristmas.gingerbread_star_uncooked": "Nyers mézeskalács csillag",
   "item.forechristmas.gingerbread_star_cooked": "Sült mézeskalács csillag",
   "item.forechristmas.flour": "Liszt",
+  "item.forechristmas.pestle": "Mozsártörő",
 
-  "block.forechristmas.millstone": "Malomkő"
+  "block.forechristmas.millstone": "Malomkő",
+  "block.forechristmas.mortar": "Mozsár"
 }

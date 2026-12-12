@@ -22,4 +22,6 @@ public class ModItemIds {
     public static final ResourceKey<Item> GINGERBREAD_STAR_COOKED = create("gingerbread_star_cooked");
 
     public static final ResourceKey<Item> FLOUR = create("flour");
+
+    public static final ResourceKey<Item> PESTLE = create("pestle");
 }

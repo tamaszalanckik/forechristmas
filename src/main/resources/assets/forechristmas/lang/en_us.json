@@ -6,6 +6,9 @@
     "item.forechristmas.gingerbread_star_uncooked": "Gingerbread star uncooked",
     "item.forechristmas.gingerbread_star_cooked": "Gingerbread star cooked",
     "item.forechristmas.flour": "Flour",
+    "item.forechristmas.pestle": "Pestle",
 
-    "block.forechristmas.millstone": "Millstone"
+    "block.forechristmas.millstone": "Millstone",
+    "block.forechristmas.mortar": "Mortar"
+
 }
