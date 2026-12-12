@@ -31,7 +31,7 @@ public class ModBlocks {
 
     public static final Block MILLSTONE = register(
             ModBlockItemIds.MILLSTONE,
-            Block::new,
+            MillstoneBlock::new,
             BlockBehaviour.Properties.of().sound(SoundType.ANVIL)
     );
 }
