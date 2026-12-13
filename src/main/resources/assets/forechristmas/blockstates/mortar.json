@@ -1,7 +1,16 @@
 {
     "variants": {
-        "": {
+        "mortar_fullness=0": {
             "model": "forechristmas:block/mortar"
+        },
+        "mortar_fullness=1": {
+            "model": "forechristmas:block/mortar_half"
+        },
+        "mortar_fullness=2": {
+            "model": "forechristmas:block/mortar_full"
+        },
+        "mortar_fullness=3": {
+            "model": "forechristmas:block/mortar_full_plus"
         }
     }
 }
