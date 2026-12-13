@@ -81,6 +81,6 @@ public class ModItems {
     public static final Item PESTLE = register(
         ModItemIds.PESTLE,
         Item::new,
-        new Item.Properties()
+        new Item.Properties().stacksTo(1)
     );
 }
