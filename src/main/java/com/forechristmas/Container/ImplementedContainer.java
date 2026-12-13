@@ -27,8 +27,8 @@ public interface ImplementedContainer extends Container {
      * Creates a container from the item list.
      */
     static ImplementedContainer of(NonNullList<ItemStack> items) {
-        return () -> items;
-    }
+		return of(items);
+	}
 
     /**
      * Creates a new container with the specified size.
