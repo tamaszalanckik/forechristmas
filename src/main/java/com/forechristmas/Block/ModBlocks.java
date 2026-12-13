@@ -44,7 +44,7 @@ public class ModBlocks {
 
     public static final Block MORTAR = register(
         ModBlockItemIds.MORTAR,
-        Block::new,
+        MortarBlock::new,
         BlockBehaviour.Properties.of().noOcclusion()
     );
 }
