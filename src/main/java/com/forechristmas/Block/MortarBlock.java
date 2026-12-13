@@ -7,6 +7,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
@@ -32,11 +33,23 @@ public class MortarBlock extends BaseEntityBlock {
             return InteractionResult.PASS;
         }
 
-        if(!player.getItemInHand(hand).isEmpty() && mortarBlockEntity.isEmpty()){
-            mortarBlockEntity.setItem(0, player.getItemInHand(hand).copy());
-            player.getItemInHand(hand).setCount(0);
-        }
+        ItemStack blockStack = mortarBlockEntity.getItem(0);
 
-        return InteractionResult.SUCCESS;
+        if(blockStack.getCount() < 3 && player.getItemInHand(hand).is(Items.WHEAT)){
+            ItemStack playerStack = player.getItemInHand(hand);
+
+            if (blockStack.isEmpty()){
+                mortarBlockEntity.setItem(0, playerStack.copyWithCount(1));
+            }
+            else {
+                mortarBlockEntity.setItem(0, playerStack.copyWithCount(blockStack.getCount() + 1));
+            }
+
+            playerStack.setCount(playerStack.getCount() - 1);
+
+            return InteractionResult.SUCCESS;
+        }
+        
+        return InteractionResult.PASS;
     }
 }
