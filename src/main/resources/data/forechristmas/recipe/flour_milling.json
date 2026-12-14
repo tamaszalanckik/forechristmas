@@ -1,0 +1,13 @@
+{
+  "type": "forechristmas:millstone",
+  "input": "minecraft:wheat",
+  "result": {
+    "id": "forechristmas:flour",
+    "count": 4
+  },
+  "bonus_result": {
+    "id": "minecraft:wheat_seeds",
+    "count": 1
+  },
+  "bonus_chance": 0.1
+}

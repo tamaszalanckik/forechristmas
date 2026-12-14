@@ -1,5 +1,6 @@
 package com.forechristmas.Menu;
 
+import com.forechristmas.Slots.MillstoneOutputSlot;
 import com.forechristmas.Types.ModMenuTypes;
 
 import net.minecraft.world.Container;
@@ -9,6 +10,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 
 public class MillstoneMenu extends AbstractContainerMenu {
 
@@ -45,9 +47,14 @@ public class MillstoneMenu extends AbstractContainerMenu {
     }
 
     private void addSlots() {
-        this.addSlot(new Slot(this.container, 0, CONTAINER_START_X, CONTAINER_START_Y));
-        this.addSlot(new Slot(this.container, 1, CONTAINER_START_X + SLOT_SIZE, CONTAINER_START_Y));
-        this.addSlot(new Slot(this.container, 2, CONTAINER_START_X + SLOT_SIZE * 2, CONTAINER_START_Y));
+        this.addSlot(new Slot(this.container, 0, CONTAINER_START_X, CONTAINER_START_Y) {
+            @Override
+            public boolean mayPlace(ItemStack stack) {
+                return stack.is(Items.WHEAT);
+            }
+        });
+        this.addSlot(new MillstoneOutputSlot(this.container, 1, CONTAINER_START_X + SLOT_SIZE, CONTAINER_START_Y));
+        this.addSlot(new MillstoneOutputSlot(this.container, 2, CONTAINER_START_X + SLOT_SIZE * 2, CONTAINER_START_Y));
     }
 
     @Override
