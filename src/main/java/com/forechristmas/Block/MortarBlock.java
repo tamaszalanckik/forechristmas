@@ -3,8 +3,10 @@ package com.forechristmas.Block;
 import org.jspecify.annotations.Nullable;
 
 import com.forechristmas.BlockEntity.MortarBlockEntity;
+import com.forechristmas.Item.ModItems;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -46,8 +48,9 @@ public class MortarBlock extends BaseEntityBlock {
         }
 
         ItemStack blockStack = mortarBlockEntity.getItem(0);
-        if(blockStack.getCount() < 3 && player.getItemInHand(hand).is(Items.WHEAT)){
-            ItemStack playerStack = player.getItemInHand(hand);
+        ItemStack playerStack = player.getItemInHand(hand);
+
+        if(blockStack.getCount() < 3 && playerStack.is(Items.WHEAT)){
 
             mortarBlockEntity.setItem(0, blockStack.isEmpty() ? playerStack.copyWithCount(1) : playerStack.copyWithCount(blockStack.getCount() + 1));
             playerStack.setCount(playerStack.getCount() - 1);
@@ -56,6 +59,16 @@ public class MortarBlock extends BaseEntityBlock {
             level.setBlockAndUpdate(pos, state.setValue(MORTAR_FULLNESS, blockState + 1));
 
             return InteractionResult.SUCCESS;
+        }
+
+        if (player.getItemInHand(hand).is(ModItems.PESTLE)){
+            int count = blockStack.getCount();
+            ItemStack itemStack = new ItemStack(ModItems.FLOUR, count * 2);
+
+            popResourceFromFace(level, pos, Direction.UP, itemStack);
+
+            mortarBlockEntity.setItem(0, ItemStack.EMPTY);
+            level.setBlockAndUpdate(pos, state.setValue(MORTAR_FULLNESS, 0));
         }
         
         return InteractionResult.PASS;
