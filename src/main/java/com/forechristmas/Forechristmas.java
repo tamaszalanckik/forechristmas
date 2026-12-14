@@ -1,5 +1,6 @@
 package com.forechristmas;
 
+import com.forechristmas.Types.ModMenuTypes;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
 
@@ -19,6 +20,8 @@ public class Forechristmas implements ModInitializer {
 		ModBlocks.accept();
 
 		ModBlockEntities.initialize();
+
+		ModMenuTypes.initialize();
 	}
 
 	public static Identifier id(String path) {

@@ -1,5 +1,6 @@
 package com.forechristmas.BlockEntity;
 
+import com.forechristmas.Menu.MillstoneMenu;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
 import net.minecraft.network.chat.Component;
@@ -23,7 +24,7 @@ import org.jspecify.annotations.Nullable;
 import com.forechristmas.Container.ImplementedContainer;
 
 public class MillstoneBlockEntity extends BlockEntity implements ImplementedContainer, MenuProvider {
-    private final NonNullList<ItemStack> items = NonNullList.withSize(1, ItemStack.EMPTY);
+    private final NonNullList<ItemStack> items = NonNullList.withSize(3, ItemStack.EMPTY);
 
     public MillstoneBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlockEntities.MILLSTONE_BLOCK_ENTITY, pos, state);
@@ -59,7 +60,7 @@ public class MillstoneBlockEntity extends BlockEntity implements ImplementedCont
 
     @Override
     public @Nullable AbstractContainerMenu createMenu(int containerId, Inventory inventory, Player player) {
-        return null;
+        return new MillstoneMenu(containerId, inventory, this);
     }
 
     @Override

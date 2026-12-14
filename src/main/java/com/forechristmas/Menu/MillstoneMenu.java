@@ -14,6 +14,12 @@ public class MillstoneMenu extends AbstractContainerMenu {
 
     private static final int SLOTS_COUNT = 3;
 
+    private static final int CONTAINER_START = 0;
+    private static final int CONTAINER_END = SLOTS_COUNT;
+
+    private static final int INVENTORY_START = CONTAINER_END;
+    private static final int INVENTORY_END = INVENTORY_START + Inventory.INVENTORY_SIZE;
+
     private static final int CONTAINER_START_X = 62;
     private static final int CONTAINER_START_Y = 17;
 
@@ -39,14 +45,30 @@ public class MillstoneMenu extends AbstractContainerMenu {
     }
 
     private void addSlots() {
-        this.addSlot(new Slot(this.container, 1, CONTAINER_START_X, CONTAINER_START_Y));
-        this.addSlot(new Slot(this.container, 2, CONTAINER_START_X + SLOT_SIZE, CONTAINER_START_Y));
-        this.addSlot(new Slot(this.container, 3, CONTAINER_START_X + SLOT_SIZE * 2, CONTAINER_START_Y));
+        this.addSlot(new Slot(this.container, 0, CONTAINER_START_X, CONTAINER_START_Y));
+        this.addSlot(new Slot(this.container, 1, CONTAINER_START_X + SLOT_SIZE, CONTAINER_START_Y));
+        this.addSlot(new Slot(this.container, 2, CONTAINER_START_X + SLOT_SIZE * 2, CONTAINER_START_Y));
     }
 
     @Override
     public ItemStack quickMoveStack(Player player, int slotIndex) {
-        return null;
+        Slot slot = this.slots.get(slotIndex);
+
+        if (!slot.hasItem()) { return ItemStack.EMPTY; }
+
+        ItemStack stack = slot.getItem();
+        ItemStack clicked = stack.copy();
+
+        if (slotIndex < CONTAINER_END) {
+            if (!this.moveItemStackTo(stack, INVENTORY_START, INVENTORY_END, true)) { return ItemStack.EMPTY; }
+        } else {
+            if (!this.moveItemStackTo(stack, CONTAINER_START, CONTAINER_END, false)) { return ItemStack.EMPTY; }
+        }
+
+        if (stack.isEmpty()) { slot.setByPlayer(ItemStack.EMPTY); }
+        else { slot.setChanged(); }
+
+        return clicked;
     }
 
     @Override

@@ -10,6 +10,8 @@ import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.MenuType;
 
 public class ModMenuTypes {
+    public static void initialize() {}
+
     public static final MenuType<MillstoneMenu> MILLSTONE = register("millstone", MillstoneMenu::new);
 
     public static <T extends AbstractContainerMenu> MenuType<T> register(
