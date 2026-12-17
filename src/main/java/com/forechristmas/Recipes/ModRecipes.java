@@ -1,6 +1,5 @@
 package com.forechristmas.Recipes;
 
-import com.forechristmas.Forechristmas;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
